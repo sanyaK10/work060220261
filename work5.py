@@ -1,0 +1,5 @@
+ryad = input("Введіть рядок: ")
+r = input("Введіть слово яке вам треба замінити: ")
+e = input("Введіть слово для заміни")
+text_modified = ryad.replace(r,e)
+print(text_modified)
